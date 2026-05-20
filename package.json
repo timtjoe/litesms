@@ -1,0 +1,24 @@
+{
+  "name": "litesms",
+  "private": false,
+  "version": "0.0.1",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/litesms.cjs.js",
+  "module": "./dist/litesms.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/litesms.es.js",
+      "require": "./dist/litesms.cjs.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^8.0.12"
+  }
+}
